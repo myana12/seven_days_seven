@@ -1,4 +1,4 @@
-7 days 7 projects to get good at backend
+7 projects to get good at backend
 
 1 -> URL Shortener
 
